@@ -16,10 +16,10 @@ export const personalInfo = {
 
 export const roles = [
   'Software Developer',
-  'Electrical & Information Engineer',
+  'Electrical Engineer',
   'Backend Developer',
   '.NET Developer',
-  'Founder of CodevMasters',
+  'CodevMasters Founder',
 ]
 
 export const experience = [

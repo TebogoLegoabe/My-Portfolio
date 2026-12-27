@@ -37,14 +37,14 @@ export default function Contact() {
         <Reveal delay={0.1}>
           <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
             {/* Left column — contact info */}
-            <div className="space-y-3">
+            <div className="space-y-3 min-w-0">
               <a href={`mailto:${personalInfo.email}`} className="card-base flex items-center gap-3 p-4 no-underline text-inherit group">
                 <div className="w-10 h-10 rounded-lg flex items-center justify-center text-primary shrink-0" style={{ background: 'rgba(56,189,248,0.08)' }}>
                   <Mail size={18} />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <div className="font-mono text-[10px] font-semibold text-primary tracking-wider uppercase">Email</div>
-                  <div className="text-sm text-slate-400">{personalInfo.email}</div>
+                  <div className="text-sm text-slate-400 break-words">{personalInfo.email}</div>
                 </div>
               </a>
 
@@ -73,7 +73,7 @@ export default function Contact() {
             </div>
 
             {/* Right column — social + CTA */}
-            <div className="space-y-3">
+            <div className="space-y-3 min-w-0">
               <a
                 href={personalInfo.linkedin}
                 target="_blank"
