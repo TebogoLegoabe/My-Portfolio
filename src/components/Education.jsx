@@ -6,7 +6,7 @@ export default function Education() {
   return (
     <section id="education" className="relative z-10 py-20 px-6 section-alt">
       <div className="max-w-5xl mx-auto">
-        <SectionHeader label="// Education" title="Education & Certifications" />
+        <SectionHeader title="Education & Certifications" />
 
         <div className="grid sm:grid-cols-2 gap-5 max-w-3xl">
           {education.map((edu, i) => (

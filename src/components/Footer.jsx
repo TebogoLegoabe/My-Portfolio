@@ -25,9 +25,8 @@ export default function Footer() {
         ))}
       </div>
       <p className="font-mono text-xs text-slate-600">
-        <span className="text-primary">&lt;</span> Designed &amp; Built by{' '}
-        <span className="text-primary">Tebogo Legoabe</span>{' '}
-        <span className="text-primary">/&gt;</span>
+        Designed &amp; Built by{' '}
+        <span className="text-primary">Tebogo Legoabe</span>
         <br />
         &copy; {new Date().getFullYear()}
       </p>

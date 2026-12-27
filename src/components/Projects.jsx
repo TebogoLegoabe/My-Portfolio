@@ -7,9 +7,9 @@ export default function Projects() {
   return (
     <section id="projects" className="relative z-10 py-20 px-6">
       <div className="max-w-5xl mx-auto">
-        <SectionHeader label="// Projects" title="Featured Work" />
+        <SectionHeader title="Featured Work" />
 
-        <div className="grid md:grid-cols-3 gap-5">
+        <div className="grid md:grid-cols-2 gap-5">
           {projects.map((project, i) => {
             const Icon = project.icon
             return (

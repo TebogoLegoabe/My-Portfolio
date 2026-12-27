@@ -7,7 +7,7 @@ export default function Experience() {
   return (
     <section id="experience" className="relative z-10 py-20 px-6">
       <div className="max-w-5xl mx-auto">
-        <SectionHeader label="// Experience" title="Where I've Worked" />
+        <SectionHeader title="Experience" />
 
         <div className="relative max-w-3xl">
           {/* Timeline line */}
@@ -39,9 +39,11 @@ export default function Experience() {
                     <Building2 size={14} />
                     {exp.company}
                   </div>
-                  <p className="text-sm text-slate-400 leading-relaxed">
-                    {exp.description}
-                  </p>
+                  <ul className="list-disc pl-4 space-y-1.5 text-sm text-slate-400 leading-relaxed marker:text-primary/50">
+                    {exp.highlights.map((h) => (
+                      <li key={h}>{h}</li>
+                    ))}
+                  </ul>
                   <div className="flex flex-wrap gap-1.5 mt-4">
                     {exp.tech.map((t) => (
                       <span

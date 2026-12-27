@@ -27,7 +27,7 @@ export default function Contact() {
   return (
     <section id="contact" className="relative z-10 py-20 px-6">
       <div className="max-w-5xl mx-auto">
-        <SectionHeader label="// Contact" title="Let's Connect" />
+        <SectionHeader title="Let's Connect" />
         <Reveal>
           <p className="text-slate-400 text-base -mt-6 mb-8 max-w-lg">
             Interested in working together? I&apos;d love to hear from you.

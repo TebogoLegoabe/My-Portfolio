@@ -7,7 +7,7 @@ export default function About() {
   return (
     <section id="about" className="relative z-10 py-20 px-6 section-alt">
       <div className="max-w-5xl mx-auto">
-        <SectionHeader label="// About" title="Who I Am" />
+        <SectionHeader title="About" />
 
         <div className="grid md:grid-cols-2 gap-12 items-start">
           <Reveal delay={0.1}>

@@ -1,10 +1,7 @@
 import { Mail, Briefcase, Linkedin, Github, ExternalLink, ChevronDown } from 'lucide-react'
-import { useTypingEffect } from '../hooks/useTypingEffect'
-import { personalInfo, roles } from '../data/portfolio'
+import { personalInfo } from '../data/portfolio'
 
 export default function Hero() {
-  const typedText = useTypingEffect(roles)
-
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
   }
@@ -20,13 +17,12 @@ export default function Hero() {
           {personalInfo.name}
         </h1>
 
-        {/* Typed role */}
+        {/* Title */}
         <div
-          className="font-mono text-lg md:text-xl text-primary mb-4 min-h-[1.6em] opacity-0"
+          className="text-lg md:text-xl font-medium text-primary mb-4 opacity-0"
           style={{ animation: 'fadeInUp 0.6s 0.6s forwards' }}
         >
-          &gt; {typedText}
-          <span className="animate-blink">|</span>
+          {personalInfo.title}
         </div>
 
         {/* Summary */}

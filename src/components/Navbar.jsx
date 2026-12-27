@@ -15,19 +15,12 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 inset-x-0 z-50 flex justify-between items-center px-6 backdrop-blur-xl transition-all duration-300 ${
+        className={`fixed top-0 inset-x-0 z-50 flex justify-end md:justify-center items-center px-6 backdrop-blur-xl transition-all duration-300 ${
           scrolled
             ? 'py-2.5 bg-surface/95 border-b border-primary/10'
             : 'py-4 bg-surface/60 border-b border-transparent'
         }`}
       >
-        <button
-          onClick={() => scrollTo('hero')}
-          className="text-xl font-extrabold tracking-wider text-gradient cursor-pointer"
-        >
-          TL://
-        </button>
-
         {/* Desktop links */}
         <ul className="hidden md:flex gap-8 list-none m-0 p-0">
           {navItems.map((item) => (
