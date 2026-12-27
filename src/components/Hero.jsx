@@ -12,19 +12,6 @@ export default function Hero() {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center px-6 pt-24 pb-16 z-10">
       <div className="text-center max-w-3xl">
-        {/* Status badge */}
-        <div
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-8 text-accent-green text-xs font-mono opacity-0"
-          style={{
-            background: 'rgba(0,255,136,0.08)',
-            border: '1px solid rgba(0,255,136,0.2)',
-            animation: 'fadeInUp 0.6s 0.2s forwards',
-          }}
-        >
-          <span className="w-1.5 h-1.5 rounded-full bg-accent-green animate-pulse-glow shadow-[0_0_8px_rgba(0,255,136,0.6)]" />
-          Open to opportunities
-        </div>
-
         {/* Name */}
         <h1
           className="text-5xl sm:text-6xl md:text-7xl font-extrabold leading-[1.05] mb-4 text-gradient-light opacity-0"

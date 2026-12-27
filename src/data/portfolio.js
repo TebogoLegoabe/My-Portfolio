@@ -1,5 +1,5 @@
 import {
-  Code2, CircuitBoard, Server, Wrench, Shield, Radio, Zap,
+  Code2, CircuitBoard, Server, Wrench, Shield, Radio, Zap, Lock,
 } from 'lucide-react'
 
 export const personalInfo = {
@@ -7,44 +7,53 @@ export const personalInfo = {
   title: 'Software Developer & Electrical Engineer',
   email: 'tebogolegoabe5@gmail.com',
   phone: '+27 71 422 7470',
-  location: 'Johannesburg, South Africa',
+  location: 'Cape Town, South Africa',
   linkedin: 'https://www.linkedin.com/in/tebogo-legoabe',
   github: 'https://github.com/TebogoLegoabe',
   summary:
-    'Electrical Engineering graduate and software developer building production-minded web platforms, secure backend services, embedded systems, and communication infrastructure. Strong in Python, C#, C/C++, Rust, SQL, React, Flask, .NET, PostgreSQL, Docker, and secure authentication flows.',
+    'Software developer and Electrical & Information Engineering honours graduate, leading a project on an NFC-based smart lock at Sedna Inc. I work across C#/.NET services, mobile apps, firmware and hardware, and trace faults from the circuit to the server.',
 }
 
 export const roles = [
   'Software Developer',
-  'Electrical Engineer',
-  'Embedded Systems Engineer',
+  'Electrical & Information Engineer',
   'Backend Developer',
-  'Systems Architect',
-]
-
-export const stats = [
-  { value: 7, label: 'Languages' },
-  { value: 3, label: 'Years Exp.' },
-  { value: 16, label: 'Tools' },
-  { value: 5, label: 'Roles' },
+  '.NET Developer',
+  'Founder of CodevMasters',
 ]
 
 export const experience = [
   {
-    date: 'Nov 2025 - Present',
+    date: 'Dec 2026 - Present',
+    role: 'Software Developer',
+    company: 'Sedna Inc, Cape Town',
+    description:
+      'Leading a project on an NFC-based smart lock product across backend, mobile, firmware and hardware. Building C#/.NET services and Web APIs, plus a .NET MAUI app that communicates with the lock over NFC. Migrating services from SQL Server to PostgreSQL, and tracing faults to their root cause across the whole system.',
+    tech: ['C# .NET', '.NET MAUI', 'NFC', 'PostgreSQL', 'RabbitMQ', 'OpenBao', 'Docker'],
+  },
+  {
+    date: 'Nov 2025 - Dec 2026',
     role: 'Junior Application Developer',
     company: 'Sedna Inc',
     description:
-      'Developing secure communication systems with OAuth 2.0/Keycloak SSO, Step CA certificate automation for mTLS, RabbitMQ messaging, and database-backed device identity. Designing exchange patterns and routing flows for reliable device-specific messaging.',
-    tech: ['C# .NET', 'SQL Server', 'PostgreSQL', 'Docker', 'RabbitMQ', 'OAuth 2.0', 'Keycloak'],
+      'Redesigned RabbitMQ messaging with device-specific queues for real-time synchronisation, and implemented a unique device identifier stored in both the database and the physical devices. Secured device and service communication with mutual TLS, automated certificate management and OAuth 2.0. Configured and debugged GitLab CI/CD pipelines for Linux and Windows builds.',
+    tech: ['C# .NET', 'SQL Server', 'RabbitMQ', 'Keycloak', 'Step CA', 'mTLS', 'GitLab CI/CD'],
   },
   {
-    date: 'Jun-Jul 2022 & Nov-Dec 2023',
-    role: 'Student Intern',
-    company: 'Schauenburg Systems',
+    date: 'Jul 2024 - Present',
+    role: 'Co-Founder',
+    company: 'OneApplyHub (Pty) Ltd',
     description:
-      'Tested, validated, and analyzed embedded systems and communication devices. Ran Acceptance Test Procedures on mobile radios, compiled technical reports, diagnosed EMPI tag faults, designed a battery test jig, and contributed user documentation for SCASII Manager.',
-    tech: ['Embedded C', 'Hardware Testing', 'ATP/ATR', 'Circuit Analysis', 'Soldering', 'Documentation'],
+      'Designed the backend architecture for a student application platform, and led infrastructure and cost planning for a move to AWS serverless.',
+    tech: ['Python', 'Flask', 'React', 'PostgreSQL', 'AWS'],
+  },
+  {
+    date: 'Feb 2024 - Present',
+    role: 'Founder',
+    company: 'CodevMasters',
+    description:
+      'Built and run a live one-on-one tutoring platform, from the Flask backend and React frontend to deployment, clients and billing.',
+    tech: ['Python', 'Flask', 'React', 'Railway', 'Vercel'],
   },
   {
     date: 'Feb 2024 - Nov 2025',
@@ -62,51 +71,68 @@ export const experience = [
       'Individual tutoring in software development, Python, C++, circuit analysis, mathematics, and physics for university engineering students.',
     tech: ['Python', 'C++', 'Circuit Analysis', 'Mathematics'],
   },
+  {
+    date: 'Jun-Jul 2022 & Nov-Dec 2023',
+    role: 'Student Intern',
+    company: 'Schauenburg Systems',
+    description:
+      'Tested, validated, and analyzed embedded systems and communication devices. Ran Acceptance Test Procedures on mobile radios, compiled technical reports, diagnosed EMPI tag faults, designed a battery test jig, and contributed user documentation for SCASII Manager.',
+    tech: ['Embedded C', 'Hardware Testing', 'ATP/ATR', 'Circuit Analysis', 'Soldering', 'Documentation'],
+  },
 ]
 
 export const skills = [
   {
     icon: Code2,
     title: 'Programming Languages',
-    tags: ['C', 'C++', 'C#', 'Python', 'Rust', 'SQL', 'Assembly'],
+    tags: ['C#', 'Python', 'C++', 'C', 'JavaScript', 'SQL', 'Rust', 'Assembly'],
   },
   {
     icon: CircuitBoard,
     title: 'Engineering & Hardware',
-    tags: ['Embedded Systems', 'Signal Processing', 'Circuit Design', 'Measurement Systems'],
+    tags: ['Embedded Systems', 'Microcontrollers', 'NFC', 'J-Link Debugging', 'Circuit Design', 'Signal Processing', 'Oscilloscopes', 'Soldering', 'Acceptance Testing'],
   },
   {
     icon: Server,
-    title: 'Backend & Infrastructure',
-    tags: ['.NET', 'Flask', 'SQL Server', 'PostgreSQL', 'RabbitMQ', 'OAuth 2.0', 'REST APIs', 'mTLS'],
+    title: 'Backend, Mobile & Security',
+    tags: ['.NET', '.NET MAUI', 'Flask', 'React', 'REST APIs', 'PostgreSQL', 'SQL Server', 'RabbitMQ', 'OAuth 2.0', 'Keycloak', 'mTLS', 'Step CA', 'OpenBao'],
   },
   {
     icon: Wrench,
     title: 'Tools & Platforms',
-    tags: ['Linux/Unix', 'Docker', 'Git & GitHub', 'Postman', 'PgAdmin', 'Railway', 'Vercel', 'MATLAB', 'Power BI', 'CAD'],
+    tags: ['Linux/Unix', 'Docker', 'Kubernetes', 'GitLab CI/CD', 'Git & GitHub', 'Postman', 'PgAdmin', 'Railway', 'Vercel', 'MATLAB', 'Power BI', 'CAD'],
   },
 ]
 
 export const projects = [
   {
-    icon: Server,
+    icon: Lock,
     number: '01',
-    title: 'oneApplyHub 2.0',
+    title: 'NFC Smart Lock',
+    description:
+      'Smart lock and access-control product at Sedna Inc, spanning .NET backend services, a .NET MAUI mobile app that talks to the lock over NFC, firmware and hardware. I currently lead a project on it.',
+    tech: ['C# .NET', '.NET MAUI', 'NFC', 'PostgreSQL', 'OpenBao'],
+  },
+  {
+    icon: Server,
+    number: '02',
+    title: 'OneApplyHub 2.0',
     description:
       'Student accommodation platform for discovering verified residences, comparing options, submitting guided applications, tracking status, and managing admin workflows with secure authentication.',
     tech: ['React 19', 'Flask', 'PostgreSQL', 'JWT', 'Docker'],
   },
   {
     icon: Code2,
-    number: '02',
+    number: '03',
     title: 'CodevMasters',
+    link: 'https://codevmasters.com',
     description:
       'Private peer tutoring platform connecting coding students and tutors with role-based dashboards, tutoring requests, tutor applications, bookings, earnings tracking, and admin review tools.',
     tech: ['React', 'TypeScript', 'Flask', 'SQLAlchemy', 'Railway'],
   },
   {
     icon: Shield,
-    number: '03',
+    number: '04',
     title: 'Secure Communication Platform',
     description:
       'Enterprise messaging infrastructure with OAuth 2.0/Keycloak SSO, mTLS certificate automation through Step CA, and RabbitMQ exchange patterns for device-specific routing.',
@@ -114,7 +140,7 @@ export const projects = [
   },
   {
     icon: Radio,
-    number: '04',
+    number: '05',
     title: 'Embedded Systems Validation Suite',
     description:
       'Full product validation cycle for communication devices, covering Acceptance Test Procedures on mobile radios, fault diagnosis, battery test jig design, and compliance reporting.',
@@ -122,7 +148,7 @@ export const projects = [
   },
   {
     icon: Zap,
-    number: '05',
+    number: '06',
     title: 'Battery Test Jig',
     description:
       'Designed and built a custom hardware test jig for battery testing, with cross-team collaboration on supporting documentation and tooling.',
@@ -130,16 +156,34 @@ export const projects = [
   },
 ]
 
+export const stats = [
+  { value: skills[0].tags.length, label: 'Languages' },
+  { value: 4, suffix: '+', label: 'Years Tutoring' },
+  { value: projects.length, label: 'Featured Projects' },
+  { value: 2, label: 'Platforms Founded' },
+]
+
 export const education = [
   {
     year: '2020 - 2025',
-    degree: 'BSc Electrical & Information Engineering',
+    degree: 'BSc (Hons) Electrical & Information Engineering',
     school: 'Wits University, Johannesburg',
+    detail: 'A for both the final-year design and investigation projects.',
   },
   {
     year: '2022 - 2023',
     degree: 'Software Engineering (Back-end)',
     school: 'ALX Africa',
+  },
+  {
+    year: 'Jan 2026',
+    degree: 'Foundational C# with Microsoft',
+    school: 'freeCodeCamp certification',
+  },
+  {
+    year: 'Jul 2024',
+    degree: 'AI Career Essentials',
+    school: 'ALX Africa certification',
   },
 ]
 

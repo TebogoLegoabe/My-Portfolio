@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useInView } from '../hooks/useInView'
 
-export default function AnimatedCounter({ target, suffix = '+' }) {
+export default function AnimatedCounter({ target, suffix = '' }) {
   const [count, setCount] = useState(0)
   const [ref, isVisible] = useInView()
 

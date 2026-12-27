@@ -1,3 +1,4 @@
+import { ExternalLink } from 'lucide-react'
 import Reveal from './Reveal'
 import SectionHeader from './SectionHeader'
 import { projects } from '../data/portfolio'
@@ -36,6 +37,16 @@ export default function Projects() {
                     <p className="text-sm text-slate-400 leading-relaxed mb-4 flex-1">
                       {project.description}
                     </p>
+                    {project.link && (
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-sm text-primary mb-4 no-underline hover:underline"
+                      >
+                        Visit site <ExternalLink size={12} />
+                      </a>
+                    )}
                     <div className="flex flex-wrap gap-1.5">
                       {project.tech.map((t) => (
                         <span

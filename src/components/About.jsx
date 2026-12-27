@@ -17,23 +17,20 @@ export default function About() {
                 <span className="text-primary font-semibold">
                   Electrical &amp; Information Engineering
                 </span>{' '}
-                graduate from Wits University with a passion for building at
-                the intersection of hardware and software. My experience spans
-                from testing embedded communication devices at{' '}
+                honours graduate from Wits University, working where software
+                meets hardware. I started out testing mining-safety devices at{' '}
                 <span className="text-primary font-semibold">Schauenburg Systems</span>{' '}
-                to developing secure enterprise messaging platforms at{' '}
+                and now lead a project on an NFC-based smart lock at{' '}
                 <span className="text-primary font-semibold">Sedna Inc</span>.
               </p>
               <p>
-                I bring strong capability in{' '}
-                <span className="text-primary font-semibold">backend development</span>,{' '}
-                <span className="text-primary font-semibold">system architecture</span>,
-                and{' '}
-                <span className="text-primary font-semibold">
-                  hardware-software integration
-                </span>
-                , with a practical, results-driven approach to engineering
-                challenges.
+                Engineering still shapes how I write software: understand the
+                whole system, trust the evidence and debug patiently. Outside
+                Sedna, I founded{' '}
+                <span className="text-primary font-semibold">CodevMasters</span>,
+                co-founded{' '}
+                <span className="text-primary font-semibold">OneApplyHub</span>,
+                and tutor engineering, maths and programming students.
               </p>
             </div>
           </Reveal>
@@ -43,7 +40,7 @@ export default function About() {
               {stats.map((stat) => (
                 <div key={stat.label} className="card-base text-center p-5">
                   <div className="text-3xl font-black text-gradient">
-                    <AnimatedCounter target={stat.value} />
+                    <AnimatedCounter target={stat.value} suffix={stat.suffix} />
                   </div>
                   <div className="font-mono text-[11px] text-slate-500 tracking-wider uppercase mt-1">
                     {stat.label}
